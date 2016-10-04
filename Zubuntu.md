@@ -1,1 +1,0 @@
-Zubuntu is a Linux based operating system (OS), built in SUSE. Ubuntu users will most likely love Zubuntu. Zubuntu is designed to be a simple OS that is user-friendly and also can be used as a complicated development system simultaneously.
